@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TeddyBearSoft CookBook</title>
+<style>
+:root{
+--bg:#0f1115;
+--card:#171a21;
+--text:#f5f1ea;
+--muted:#b9b1a4;
+--accent:#c69b63;
+--line:#2b303a;
+}
+*{box-sizing:border-box}
+body{
+margin:0;
+background:linear-gradient(180deg,#0d0f13,#141820);
+color:var(--text);
+font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',sans-serif;
+line-height:1.65;
+padding:24px;
+}
+.container{
+max-width:980px;
+margin:0 auto;
+}
+.card{
+background:rgba(23,26,33,.95);
+border:1px solid var(--line);
+border-radius:28px;
+padding:28px;
+margin-bottom:24px;
+box-shadow:0 10px 40px rgba(0,0,0,.35);
+backdrop-filter: blur(10px);
+}
+h1,h2,h3{
+margin-top:0;
+letter-spacing:-0.02em;
+}
+h1{font-size:42px}
+h2{
+font-size:28px;
+padding-bottom:10px;
+border-bottom:1px solid var(--line);
+color:var(--accent);
+}
+.meta{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:12px;
+margin:18px 0 28px;
+}
+.meta div{
+background:#101318;
+padding:14px;
+border-radius:18px;
+border:1px solid var(--line);
+}
+.tag{
+display:inline-block;
+padding:6px 12px;
+border-radius:999px;
+background:#222733;
+margin:4px;
+color:#e8d9c4;
+font-size:14px;
+}
+.step{
+padding:18px;
+border-radius:18px;
+background:#101318;
+border:1px solid var(--line);
+margin:16px 0;
+}
+.note{
+background:#1b2029;
+border-left:4px solid var(--accent);
+padding:16px;
+border-radius:14px;
+}
+ul{padding-left:24px}
+a{color:#e5c08d;text-decoration:none}
+small{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="card">
+<h1>TeddyBearSoft CookBook</h1>
+<p>Коллекция рецептов Теда.</p>
+<ul>
+<li><a href='recipes/kurinyy-bulon.html'>Прозрачный куриный бульон почти консоме</a><br><small>Долгий прозрачный бульон с томлением, процеживанием и аккуратным возвратом мяса.</small></li>
+<li><a href='recipes/plov-s-kurinymi-bedrami.html'>Плов с куриными бёдрами и барбарисом</a><br><small>Домашний плов с куриными бёдрами, египетскими специями и правильным зирваком.</small></li>
+<li><a href='recipes/farfalle-grebeshki-tryufel.html'>Фарфалле с гребешками и чёрным трюфелем</a><br><small>Сливочная паста с гребешками и трюфелем в ресторанном стиле.</small></li>
+<li><a href='recipes/pechen-cyplenka.html'>Печень цыплёнка с карамелизированным луком</a><br><small>Нежная печень с глянцевым соусом и карамелизированным луком.</small></li>
+</ul>
+</div>
+</div>
+</body>
+</html>
